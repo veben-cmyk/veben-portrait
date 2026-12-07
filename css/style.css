@@ -10,3 +10,18 @@
 /* logo clair sur fond sombre, logo normal sur fond clair */
 [data-theme="dark"]  .logo-light { display: none; }
 [data-theme="light"] .logo-dark  { display: none; }
+
+@media (min-width: 768px) {
+  .hero-img {
+    --fade-x: linear-gradient(to right, transparent 0%, #000 40%, #000 88%, transparent 100%);
+    --fade-y: linear-gradient(to bottom, #000 0%, #000 75%, transparent 100%);
+    -webkit-mask-image: var(--fade-x), var(--fade-y);
+    -webkit-mask-composite: source-in;
+    mask-image: var(--fade-x), var(--fade-y);
+    mask-composite: intersect;
+  }
+}
+
+.hero-text {
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.6);
+}
