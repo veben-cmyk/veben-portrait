@@ -1,0 +1,12 @@
+:root, [data-theme="dark"] {
+  --bg: #0F1012; --panel: #1A1B1D; --line: #2B2D31;
+  --text: #F3F4F6; --muted: #A9ADB5; --accent: #7C99F7;
+}
+[data-theme="light"] {
+  --bg: #FAFAF8; --panel: #FFFFFF; --line: #E3E3DF;
+  --text: #1A1B1D; --muted: #5B5F66; --accent: #2348c4;
+}
+
+/* logo clair sur fond sombre, logo normal sur fond clair */
+[data-theme="dark"]  .logo-light { display: none; }
+[data-theme="light"] .logo-dark  { display: none; }
