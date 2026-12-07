@@ -22,7 +22,7 @@ list.innerHTML = sections.map(section => {
         <span class="text-sm uppercase tracking-widest text-accent">${d.date}</span>
         <h3 class="font-serif text-3xl text-ink md:text-4xl">${d.title}</h3>
         <p class="text-lg leading-relaxed text-muted">${d.story}</p>
-        <span class="text-sm text-muted">${d.tech} · ${d.format || '[FORMAT]'} · ${d.time || '[TEMPS DE RÉALISATION]'}</span>
+        <span class="text-sm text-muted">${d.tech}</span>
       </div>
     </article>`).join('');
 

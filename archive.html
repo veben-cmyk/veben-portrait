@@ -26,12 +26,8 @@
     </script>
 </head>
 <body class="bg-bg text-ink font-sans">
-  <!-- Colle ici ton <header> de index.html.
-       Change les liens : Accueil → index.html, Galerie → index.html#galerie,
-       Commander → index.html#commander, À propos → index.html#apropos,
-       Archive → archive.html -->
 
-       <header class="sticky top-0 z-50 bg-bg border-b border-line">
+    <header class="sticky top-0 z-50 bg-bg border-b border-line">
         <div class="max-w-[1280px] mx-auto flex items-center justify-between px-5 md:px-16 py-3">
 
             <a href="index.html" aria-label="Veben, accueil">
@@ -68,21 +64,21 @@
         </div>
     </header>
 
-  <main class="mx-auto max-w-6xl px-5 py-12 md:px-16">
-    <h1 class="font-serif text-5xl text-ink md:text-6xl">L'archive</h1>
-    <p class="mt-5 max-w-xl text-lg text-muted">Tous mes dessins, du plus récent au plus ancien. Un dessin, un défi, et son histoire.</p>
-    <div id="archive-chips" class="mt-8 flex flex-wrap gap-3"></div>
-    <div id="archive-list"></div>
-  </main>
+    <main class="mx-auto max-w-6xl px-5 py-12 md:px-16">
+        <h1 class="font-serif text-5xl text-ink md:text-6xl">L'archive</h1>
+        <p class="mt-5 max-w-xl text-lg text-muted">Tous mes dessins, du plus récent au plus ancien. Un dessin, un défi, et son histoire.</p>
+        <div id="archive-chips" class="mt-8 flex flex-wrap gap-3"></div>
+        <div id="archive-list"></div>
+    </main>
 
-  <!-- Colle ici ton <footer> de index.html -->
+    
 
-     <footer class="border-t border-line">
+    <footer class="border-t border-line">
         <div class="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-12 md:flex-row md:items-center md:justify-between md:px-16">
 
             <div>
-            <img src="images/logo-clair.svg" alt="Veben" class="logo-dark h-10">
-            <img src="images/logo.svg" alt="Veben" class="logo-light h-10">
+            <img src="images/img/logo-clair.svg" alt="Veben" class="logo-dark h-10">
+            <img src="images/img/logo.svg" alt="Veben" class="logo-light h-10">
             </div>
 
             <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
@@ -92,7 +88,8 @@
             <a href="#apropos" class="hover:text-ink">À propos</a>
             </nav>
 
-            <p class="text-sm text-muted">[TES RÉSEAUX : Instagram, TikTok…]</p>
+            <!-- après -->
+            <ul data-reseaux="github,linkedin,whatsapp" class="flex gap-3"></ul>
         </div>
 
         <div class="border-t border-line py-5 text-center text-xs text-muted">
