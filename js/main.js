@@ -124,3 +124,14 @@ document.querySelectorAll("[data-reseaux]").forEach((conteneur) => {
     .map(boutonReseau)
     .join("");
 });
+
+
+// videos
+// -------------
+/* ===== Une seule vidéo à la fois ===== */
+document.addEventListener('play', (e) => {
+  if (e.target.tagName !== 'VIDEO') return;
+  document.querySelectorAll('video').forEach((video) => {
+    if (video !== e.target) video.pause();
+  });
+}, true);
