@@ -9,7 +9,7 @@ const drawings = [
   { section: 'portraits', img: 'verre', title: 'Éclats', date: '26 avr. 2025', tech: 'Graphite sur papier',
     alt: 'Portrait au graphite d’une femme dont le visage est brisé par des éclats de verre',
     story: 'Un exercice sur la matière : dessiner le verre brisé, ses reflets, avec le visage qui se fragmente derrière.' },
-  { section: 'portraits', img: 'boucles', title: 'Pour le plaisir', date: '[DATE]', tech: 'Graphite sur papier',
+  { section: 'portraits', img: 'boucles', title: 'Pour le plaisir', date: '24 Mars. 2025', tech: 'Graphite sur papier',
     alt: 'Portrait au graphite d’une femme aux cheveux bouclés, lumière contrastée',
     story: 'Un dessin fait juste pour le fun, sans défi imposé.' },
   { section: 'portraits', img: 'kendrick', title: 'Kendrick Lamar', date: '15 févr. 2025', tech: 'Graphite sur papier',
