@@ -130,8 +130,23 @@ document.querySelectorAll("[data-reseaux]").forEach((conteneur) => {
 // -------------
 /* ===== Une seule vidéo à la fois ===== */
 document.addEventListener('play', (e) => {
-  if (e.target.tagName !== 'VIDEO') return;
-  document.querySelectorAll('video').forEach((video) => {
-    if (video !== e.target) video.pause();
-  });
+    if (e.target.tagName !== 'VIDEO') return;
+        document.querySelectorAll('video').forEach((video) => {
+            if (video !== e.target) video.pause();
+    });
 }, true);
+
+/* ===== Apparition au scroll ===== */
+const observateur = new IntersectionObserver((entrees) => {
+    entrees.forEach((entree) => {
+        if (entree.isIntersecting) {
+                entree.target.classList.add('visible');
+                observateur.unobserve(entree.target);
+        }
+    });
+}, { threshold: 0.15 });
+
+function observerReveal() {
+    document.querySelectorAll('.reveal:not(.visible)').forEach((el) => observateur.observe(el));
+}
+observerReveal();

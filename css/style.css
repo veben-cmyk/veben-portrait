@@ -1,10 +1,14 @@
 :root, [data-theme="dark"] {
   --bg: #0F1012; --panel: #1A1B1D; --line: #2B2D31;
   --text: #F3F4F6; --muted: #A9ADB5; --accent: #7C99F7;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --shadow-hover: 0 18px 45px rgba(0, 0, 0, 0.7);
 }
 [data-theme="light"] {
   --bg: #FAFAF8; --panel: #FFFFFF; --line: #E3E3DF;
   --text: #1A1B1D; --muted: #5B5F66; --accent: #2348c4;
+  --shadow: 0 10px 30px rgba(26, 27, 29, 0.12);
+  --shadow-hover: 0 18px 45px rgba(26, 27, 29, 0.2);
 }
 
 /* logo clair sur fond sombre, logo normal sur fond clair */
@@ -25,5 +29,37 @@
 .hero-text {
   text-shadow: 0 1px 12px rgba(0, 0, 0, 0.6);
 }
+
+
 /* ------------------------------------------ */
+/* l'animation */
 /* ----------------------------------------- */
+
+
+html { scroll-behavior: smooth; }
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.js .reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* cards  */
+
+.card-shadow {
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+.card-shadow:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-4px);
+}
