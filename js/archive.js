@@ -13,8 +13,8 @@ list.innerHTML = sections.map(section => {
 
   const cards = items.map((d, i) => `
     <article class="grid items-center gap-8 border-t border-line py-12 md:grid-cols-2 md:gap-16">
-            <button type="button" data-open="${ordered.indexOf(d)}" aria-label="Agrandir : ${d.title}"
-              class="group cursor-zoom-in overflow-hidden rounded-xl border border-line ${i % 2 ? 'md:order-2' : ''}">
+        <button type="button" data-open="${ordered.indexOf(d)}" aria-label="Agrandir : ${d.title}"
+                class="card-shadow group cursor-zoom-in overflow-hidden rounded-xl border border-line ${i % 2 ? 'md:order-2' : ''}">
         <img src="images/img/${d.img}.webp" alt="${d.alt}" loading="lazy"
              class="block h-auto w-full transition duration-500 group-hover:scale-105">
       </button>
@@ -75,3 +75,5 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight') showLightbox(current + 1);
   if (e.key === 'ArrowLeft')  showLightbox(current - 1);
 });
+
+observerReveal();
