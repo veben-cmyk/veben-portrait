@@ -96,22 +96,34 @@
     <!-- Desktop : l'image se fond dans le fond sombre, côté gauche -->
     <div class="absolute inset-0 -z-10 hidden bg-gradient-to-r from-[#0F1012] from-35% via-[#0F1012]/60 via-55% to-transparent to-85% md:block"></div>
 
-    <div class="mx-auto flex min-h-[85vh] max-w-6xl flex-col justify-end px-5 py-16 md:min-h-[640px] md:justify-center md:px-16 md:py-32">
+    <div id="hero-content" class="mx-auto flex min-h-[85vh] max-w-6xl flex-col justify-end px-5 py-16 md:min-h-[640px] md:justify-center md:px-16 md:py-32">
         <p class="text-sm uppercase tracking-widest text-white/70">Portraitiste · Kinshasa</p>
 
         <h1 class="mt-4 max-w-xl font-serif text-5xl leading-tight text-white md:text-6xl">
-            Donner vie aux visages, au crayon.
+            <span class="line"><span style="--i:0">Donner vie</span></span>
+            <span class="line"><span style="--i:1">aux visages,</span></span>
+            <span class="line"><span style="--i:2">au crayon.</span></span>
         </h1>
 
-        <p class="mt-6 max-w-md text-white/80">
+        <p class="reveal mt-6 max-w-md text-white/80" style="transition-delay: 500ms">
             Portraits réalistes et créations sur commande
         </p>
 
-        <div class="mt-10 flex flex-wrap gap-3">
-        <a href="#commander" class="rounded-full bg-brand px-6 py-3 font-medium text-white hover:opacity-90">Commander un dessin</a>
-        <a href="#galerie" class="rounded-full border border-white/40 px-6 py-3 text-white hover:bg-white/10">Voir les dessins</a>
+
+        <div class="reveal mt-10 flex flex-wrap gap-3" style="transition-delay: 650ms">
+            <a href="#commander" class="rounded-full bg-brand px-6 py-3 font-medium text-white hover:opacity-90">Commander un dessin</a>
+            <a href="#galerie" class="rounded-full border border-white/40 px-6 py-3 text-white hover:bg-white/10">Voir les dessins</a>
         </div>
+
+
+        <ul class="reveal mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/60" style="transition-delay: 800ms">
+            <li>Fait main, au graphite</li>
+            <li>Formats A4 à A2</li>
+            <li>Commande via WhatsApp</li>
+        </ul>
     </div>
+
+
     </section>
 
     <!-- PARTIE III : Univers artistiques -->
@@ -128,7 +140,7 @@
             <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent"></div>
             <div class="absolute inset-x-0 bottom-0 p-5">
                 <h3 class="font-serif text-2xl text-white">Aaron</h3>
-                <p class="mt-1 text-sm text-white/70">Portrait réaliste</p>
+                <p class="reveal mt-1 text-sm text-white/70">Portrait réaliste</p>
             </div>
             </a>
 
@@ -138,7 +150,7 @@
             <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent"></div>
             <div class="absolute inset-x-0 bottom-0 p-5">
                 <h3 class="font-serif text-2xl text-white">Zendaya</h3>
-                <p class="mt-1 text-sm text-white/70">Portrait réaliste</p>
+                <p class="reveal mt-1 text-sm text-white/70">Portrait réaliste</p>
             </div>
             </a>
 

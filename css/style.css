@@ -82,3 +82,20 @@ header.scrolled {
   background: color-mix(in srgb, var(--bg) 80%, transparent);
   backdrop-filter: blur(16px);
 }
+
+/* hero */
+/* ------------ */
+/* ------------ */
+
+.line { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
+.js .line > span {
+  display: block;
+  transform: translateY(110%);
+  transition: transform 1.2s cubic-bezier(.22, 1, .36, 1);
+  transition-delay: calc(var(--i) * .12s + .15s);
+}
+.js.ready .line > span { transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .line > span { transform: none; transition: none; }
+}

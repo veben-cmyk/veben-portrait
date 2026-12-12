@@ -181,3 +181,13 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 onScroll();
+
+// hero
+// --------------
+// ----------------
+// hero : déclenche l'animation des lignes une fois la page chargée
+window.addEventListener('load', () => root.classList.add('ready'));
+
+// hero : le contenu monte et s'efface en défilant
+const heroContent = document.getElementById('hero-content');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
