@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Veben · Portraits au graphite</title>
+    <meta name="description" content="Portraits réalistes au graphite, dessinés à Kinshasa. Commande ton portrait sur mesure.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Veben · Portraits au graphite">
+<meta property="og:description" content="Portraits réalistes au crayon, sur commande. Kinshasa.">
+<meta property="og:url" content="https://veben-cmyk.github.io/veben-portrait/">
+<meta property="og:image" content="https://veben-cmyk.github.io/veben-portrait/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 
     <!-- applique le thème enregistré AVANT l'affichage (évite un flash) -->
@@ -89,7 +99,7 @@
         <p class="text-sm uppercase tracking-widest text-white/70">Portraitiste · Kinshasa</p>
 
         <h1 class="mt-4 max-w-xl font-serif text-5xl leading-tight text-white md:text-6xl">
-        Donner vie aux visages, au crayon.
+            Donner vie aux visages, au crayon.
         </h1>
 
         <p class="mt-6 max-w-md text-white/80">
@@ -253,117 +263,116 @@
 
     <!-- PARTIE VI : Commander -->
     <section id="commander" class="mx-auto max-w-6xl px-5 py-20 md:px-16 md:py-28">
-    <p class="text-sm uppercase tracking-widest text-accent reveal">Commander</p>
-    <h2 class="mt-3 font-serif text-4xl text-ink md:text-5xl reveal">Commander un dessin</h2>
-    <p class="mt-4 max-w-xl text-muted reveal">
-        Choisis ton format : ta demande part directement sur WhatsApp. Délai : de 7 à 14 jours selon le format, confirmé après réception de ta photo.
-    </p>
-
-    <ol class="reveal mt-10 grid gap-6 sm:grid-cols-3">
-  <li class="flex gap-4">
-    <span class="font-serif text-4xl text-accent">1</span>
-    <div>
-      <h3 class="font-serif text-xl text-ink">Décris ton projet</h3>
-      <p class="mt-1 text-sm text-muted">Photo, style, format</p>
-    </div>
-  </li>
-  <li class="flex gap-4">
-    <span class="font-serif text-4xl text-accent">2</span>
-    <div>
-      <h3 class="font-serif text-xl text-ink">Je réalise ton dessin</h3>
-      <p class="mt-1 text-sm text-muted">Avec soin, dans le détail</p>
-    </div>
-  </li>
-  <li class="flex gap-4">
-    <span class="font-serif text-4xl text-accent">3</span>
-    <div>
-      <h3 class="font-serif text-xl text-ink">Reçois ton œuvre</h3>
-      <p class="mt-1 text-sm text-muted">Livraison ou retrait</p>
-    </div>
-  </li>
-</ol>
-
-    <form id="order-form" class="mt-12 grid gap-8 lg:grid-cols-[1.4fr_1fr]">
-
-        <!-- Options -->
-        <div class="space-y-8 rounded-2xl border border-line bg-panel p-6 md:p-8 reveal">
-
-        <fieldset>
-            <legend class="text-sm font-medium text-ink">Format</legend>
-            <div class="mt-3 flex flex-wrap gap-3">
-            <label class="cursor-pointer">
-                <input type="radio" name="format" value="A4" data-price="30" class="peer sr-only" checked>
-                <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">A4</span>
-            </label>
-            <label class="cursor-pointer">
-                <input type="radio" name="format" value="A3" data-price="50" class="peer sr-only">
-                <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">A3</span>
-            </label>
-            <label class="cursor-pointer">
-                <input type="radio" name="format" value="A2" data-price="60" class="peer sr-only">
-                <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">A2</span>
-            </label>
-            </div>
-        </fieldset>
-
-        <fieldset>
-            <legend class="text-sm font-medium text-ink">Nombre de visages</legend>
-            <div class="mt-3 flex flex-wrap gap-3">
-            <label class="cursor-pointer">
-                <input type="radio" name="faces" value="1 visage" data-mult="1" class="peer sr-only" checked>
-                <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">1 visage</span>
-            </label>
-            <label class="cursor-pointer">
-                <input type="radio" name="faces" value="2 visages" data-mult="1.8" class="peer sr-only">
-                <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">2 visages</span>
-            </label>
-            <label class="cursor-pointer">
-                <input type="radio" name="faces" value="3 visages ou plus" data-mult="2.5" data-from="true" class="peer sr-only">
-                <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">3 visages ou plus</span>
-            </label>
-            </div>
-        </fieldset>
-
-        <fieldset>
-            <legend class="text-sm font-medium text-ink">Technique</legend>
-            <div class="mt-3 flex flex-wrap gap-3">
-            <label class="cursor-pointer">
-                <input type="radio" name="tech" value="Graphite" data-price="0" class="peer sr-only" checked>
-                <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">Graphite</span>
-            </label>
-            
-            </div>
-        </fieldset>
-
-        <div>
-            <label for="client-name" class="text-sm font-medium text-ink">Ton prénom</label>
-            <input id="client-name" type="text" placeholder="Ex. Marie"
-                class="mt-3 w-full rounded-xl border border-line bg-bg px-4 py-3 text-ink placeholder:text-muted focus:border-accent focus:outline-none">
-        </div>
-        </div>
-
-        <!-- Récapitulatif -->
-        <aside class="h-fit rounded-2xl border border-line bg-panel p-6 md:p-8 lg:sticky lg:top-28 reveal" style="transition-delay: 120ms">
-        <h3 class="font-serif text-2xl text-ink">Récapitulatif</h3>
-        <dl class="mt-6 space-y-3 text-sm">
-            <div class="flex justify-between"><dt class="text-muted">Format</dt><dd id="r-format" class="text-ink"></dd></div>
-            <div class="flex justify-between"><dt class="text-muted">Visages</dt><dd id="r-faces" class="text-ink"></dd></div>
-            <div class="flex justify-between"><dt class="text-muted">Technique</dt><dd id="r-tech" class="text-ink"></dd></div>
-        </dl>
-        <div class="mt-6 flex items-end justify-between border-t border-line pt-6">
-            <span class="text-muted">Estimation</span>
-            <span id="r-price" class="font-serif text-4xl text-ink"></span>
-        </div>
-        <a id="wa-btn" href="#" target="_blank" rel="noopener"
-            class="mt-6 block rounded-full bg-brand px-6 py-3 text-center font-medium text-white hover:opacity-90">
-            Envoyer sur WhatsApp
-        </a>
-        <p class="mt-3 text-center text-xs text-muted">
-            Le message est déjà écrit. Tu joindras ta photo de référence dans la conversation WhatsApp. Estimation indicative, confirmée après échange.
+        <p class="text-sm uppercase tracking-widest text-accent reveal">Commander</p>
+        <h2 class="mt-3 font-serif text-4xl text-ink md:text-5xl reveal">Commander un dessin</h2>
+        <p class="mt-4 max-w-xl text-muted reveal">
+            Choisis ton format : ta demande part directement sur WhatsApp. Délai : de 7 à 14 jours selon le format, confirmé après réception de ta photo.
         </p>
-        </aside>
 
-    </form>
+        <ol class="reveal mt-10 grid gap-6 sm:grid-cols-3">
+            <li class="flex gap-4">
+                <span class="font-serif text-4xl text-accent">1</span>
+                <div>
+                    <h3 class="font-serif text-xl text-ink">Décris ton projet</h3>
+                    <p class="mt-1 text-sm text-muted">Photo, style, format</p>
+                </div>
+            </li>
+            <li class="flex gap-4">
+                <span class="font-serif text-4xl text-accent">2</span>
+                <div>
+                    <h3 class="font-serif text-xl text-ink">Je réalise ton dessin</h3>
+                    <p class="mt-1 text-sm text-muted">Avec soin, dans le détail</p>
+                </div>
+            </li>
+            <li class="flex gap-4">
+                <span class="font-serif text-4xl text-accent">3</span>
+                <div>
+                    <h3 class="font-serif text-xl text-ink">Reçois ton œuvre</h3>
+                    <p class="mt-1 text-sm text-muted">Livraison ou retrait</p>
+                </div>
+            </li>
+        </ol>
+
+        <form id="order-form" class="mt-12 grid gap-8 lg:grid-cols-[1.4fr_1fr]">
+
+            <!-- Options -->
+            <div class="space-y-8 rounded-2xl border border-line bg-panel p-6 md:p-8 reveal">
+
+            <fieldset>
+                <legend class="text-sm font-medium text-ink">Format</legend>
+                <div class="mt-3 flex flex-wrap gap-3">
+                <label class="cursor-pointer">
+                    <input type="radio" name="format" value="A4" data-price="30" class="peer sr-only" checked>
+                    <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">A4</span>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="format" value="A3" data-price="50" class="peer sr-only">
+                    <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">A3</span>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="format" value="A2" data-price="60" class="peer sr-only">
+                    <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">A2</span>
+                </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend class="text-sm font-medium text-ink">Nombre de visages</legend>
+                <div class="mt-3 flex flex-wrap gap-3">
+                <label class="cursor-pointer">
+                    <input type="radio" name="faces" value="1 visage" data-mult="1" class="peer sr-only" checked>
+                    <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">1 visage</span>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="faces" value="2 visages" data-mult="1.8" class="peer sr-only">
+                    <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">2 visages</span>
+                </label>
+                <label class="cursor-pointer">
+                    <input type="radio" name="faces" value="3 visages ou plus" data-mult="2.5" data-from="true" class="peer sr-only">
+                    <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">3 visages ou plus</span>
+                </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend class="text-sm font-medium text-ink">Technique</legend>
+                <div class="mt-3 flex flex-wrap gap-3">
+                <label class="cursor-pointer">
+                    <input type="radio" name="tech" value="Graphite" data-price="0" class="peer sr-only" checked>
+                    <span class="block rounded-full border border-line px-5 py-2.5 text-ink transition peer-checked:border-brand peer-checked:bg-brand peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent">Graphite</span>
+                </label>
+                
+                </div>
+            </fieldset>
+
+            <div>
+                <label for="client-name" class="text-sm font-medium text-ink">Ton prénom</label>
+                <input id="client-name" type="text" placeholder="Ex. Marie"
+                    class="mt-3 w-full rounded-xl border border-line bg-bg px-4 py-3 text-ink placeholder:text-muted focus:border-accent focus:outline-none">
+            </div>
+            </div>
+
+            <!-- Récapitulatif -->
+            <aside class="h-fit rounded-2xl border border-line bg-panel p-6 md:p-8 lg:sticky lg:top-28 reveal" style="transition-delay: 120ms">
+                <h3 class="font-serif text-2xl text-ink">Récapitulatif</h3>
+                <dl class="mt-6 space-y-3 text-sm">
+                    <div class="flex justify-between"><dt class="text-muted">Format</dt><dd id="r-format" class="text-ink"></dd></div>
+                    <div class="flex justify-between"><dt class="text-muted">Visages</dt><dd id="r-faces" class="text-ink"></dd></div>
+                    <div class="flex justify-between"><dt class="text-muted">Technique</dt><dd id="r-tech" class="text-ink"></dd></div>
+                </dl>
+                <div class="mt-6 flex items-end justify-between border-t border-line pt-6">
+                    <span class="text-muted">Estimation</span>
+                    <span id="r-price" class="font-serif text-4xl text-ink"></span>
+                </div>
+                <a id="wa-btn" href="#" target="_blank" rel="noopener"
+                    class="mt-6 block rounded-full bg-brand px-6 py-3 text-center font-medium text-white hover:opacity-90">
+                    Envoyer sur WhatsApp
+                </a>
+                <p class="mt-3 text-center text-xs text-muted">
+                    Le message est déjà écrit. Tu joindras ta photo de référence dans la conversation WhatsApp. Estimation indicative, confirmée après échange.
+                </p>
+            </aside>
+        </form>
     </section>
 
     <!-- PARTIE VII : À propos -->
