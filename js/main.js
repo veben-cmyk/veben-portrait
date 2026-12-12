@@ -150,3 +150,34 @@ function observerReveal() {
     document.querySelectorAll('.reveal:not(.visible)').forEach((el) => observateur.observe(el));
 }
 observerReveal();
+
+// progress
+// --------------
+// ---------------
+const header = document.querySelector('header');
+const progress = document.getElementById('progress');
+const mobileMenu = document.getElementById('mobile-menu');
+let lastY = 0;
+let ticking = false;
+
+function onScroll() {
+  const y = window.scrollY;
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  progress.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+
+  header.classList.toggle('scrolled', y > 30);
+
+  const menuOpen = !mobileMenu.classList.contains('hidden');
+  header.classList.toggle('hide', y > lastY && y > 400 && !menuOpen);
+  lastY = y;
+  ticking = false;
+}
+
+window.addEventListener('scroll', () => {
+  if (!ticking) {
+    ticking = true;
+    requestAnimationFrame(onScroll);
+  }
+}, { passive: true });
+
+onScroll();
