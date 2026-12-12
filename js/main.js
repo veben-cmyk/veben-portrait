@@ -194,3 +194,37 @@ window.addEventListener('load', () => root.classList.add('ready'));
 // bandeau : on duplique le contenu pour que la boucle soit continue
 const marqueeTrack = document.getElementById('marquee-track');
 if (marqueeTrack) marqueeTrack.innerHTML += marqueeTrack.innerHTML;
+
+// compteur
+// ----------------
+// ----------------
+
+// compteurs animés
+function animateCount(el) {
+  const end = Number(el.dataset.count);
+  if (reduceMotion) {
+    el.textContent = end;
+    return;
+  }
+
+  const duration = 1600;
+  const startTime = performance.now();
+
+  function frame(now) {
+    const t = Math.min((now - startTime) / duration, 1);   // 0 → 1
+    const eased = 1 - Math.pow(1 - t, 4);                   // démarre vite, finit doucement
+    el.textContent = Math.round(end * eased);
+    if (t < 1) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    counterObserver.unobserve(entry.target);
+    animateCount(entry.target);
+  });
+}, { threshold: 0.6 });
+
+document.querySelectorAll('[data-count]').forEach((el) => counterObserver.observe(el));
