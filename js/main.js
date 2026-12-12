@@ -151,12 +151,12 @@ function observerReveal() {
 }
 observerReveal();
 
-// progress
-// --------------
-// ---------------
+// progress + hero au défilement
 const header = document.querySelector('header');
 const progress = document.getElementById('progress');
 const mobileMenu = document.getElementById('mobile-menu');
+const heroContent = document.getElementById('hero-content');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let lastY = 0;
 let ticking = false;
 
@@ -169,6 +169,12 @@ function onScroll() {
 
   const menuOpen = !mobileMenu.classList.contains('hidden');
   header.classList.toggle('hide', y > lastY && y > 400 && !menuOpen);
+
+  if (heroContent && !reduceMotion && y < window.innerHeight) {
+    heroContent.style.transform = `translateY(${y * 0.15}px)`;
+    heroContent.style.opacity = 1 - y / (window.innerHeight * 0.9);
+  }
+
   lastY = y;
   ticking = false;
 }
@@ -182,12 +188,9 @@ window.addEventListener('scroll', () => {
 
 onScroll();
 
-// hero
-// --------------
-// ----------------
 // hero : déclenche l'animation des lignes une fois la page chargée
 window.addEventListener('load', () => root.classList.add('ready'));
 
-// hero : le contenu monte et s'efface en défilant
-const heroContent = document.getElementById('hero-content');
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+// bandeau : on duplique le contenu pour que la boucle soit continue
+const marqueeTrack = document.getElementById('marquee-track');
+if (marqueeTrack) marqueeTrack.innerHTML += marqueeTrack.innerHTML;

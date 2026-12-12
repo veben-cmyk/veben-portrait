@@ -99,3 +99,38 @@ header.scrolled {
 @media (prefers-reduced-motion: reduce) {
   .js .line > span { transform: none; transition: none; }
 }
+
+/* bandeau */
+
+.marquee { overflow: hidden; }
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 38s linear infinite;
+}
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+.marquee-track span {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  padding: 0 28px;
+  white-space: nowrap;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(26px, 4vw, 40px);
+  color: var(--muted);
+}
+.marquee-track span::after {
+  content: "✦";
+  font-size: .5em;
+  color: var(--accent);
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}
