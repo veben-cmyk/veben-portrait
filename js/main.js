@@ -228,3 +228,47 @@ const counterObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.6 });
 
 document.querySelectorAll('[data-count]').forEach((el) => counterObserver.observe(el));
+
+// carrousel de l'archive
+// -----------------------
+// -----------------------
+const rail = document.getElementById('rail');
+
+if (rail) {
+  const railBar = document.getElementById('rail-bar');
+
+  function scrollRail(direction) {
+    const card = rail.firstElementChild;
+    rail.scrollBy({ left: direction * (card.offsetWidth + 20), behavior: 'smooth' });
+  }
+
+  document.getElementById('rail-prev').addEventListener('click', () => scrollRail(-1));
+  document.getElementById('rail-next').addEventListener('click', () => scrollRail(1));
+
+  rail.addEventListener('scroll', () => {
+    const max = rail.scrollWidth - rail.clientWidth;
+    const ratio = max > 0 ? rail.scrollLeft / max : 0;
+    railBar.style.transform = `scaleX(${0.1 + 0.9 * ratio})`;
+  }, { passive: true });
+}
+
+// etapes 
+// démarche : la ligne se remplit au défilement
+const stepsEl = document.getElementById('steps');
+
+if (stepsEl) {
+  const stepItems = stepsEl.querySelectorAll('.step');
+
+  function updateSteps() {
+    const rect = stepsEl.getBoundingClientRect();
+    const p = (window.innerHeight * 0.75 - rect.top) / (rect.height + window.innerHeight * 0.15);
+    stepsEl.style.setProperty('--p', Math.min(Math.max(p, 0), 1).toFixed(3));
+
+    stepItems.forEach((step) => {
+      step.classList.toggle('active', step.getBoundingClientRect().top < window.innerHeight * 0.72);
+    });
+  }
+
+  window.addEventListener('scroll', updateSteps, { passive: true });
+  updateSteps();
+}
