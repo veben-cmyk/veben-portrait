@@ -272,3 +272,48 @@ if (stepsEl) {
   window.addEventListener('scroll', updateSteps, { passive: true });
   updateSteps();
 }
+
+// curseur
+
+const canHover = window.matchMedia('(any-hover: hover) and (any-pointer: fine)').matches;
+console.log('effets souris', { canHover, reduceMotion });
+if (canHover && !reduceMotion) {
+
+  // boutons aimantés : ils se déplacent légèrement vers la souris
+  document.querySelectorAll('[data-magnetic]').forEach((btn) => {
+    btn.addEventListener('pointermove', (e) => {
+      const r = btn.getBoundingClientRect();
+      const dx = e.clientX - (r.left + r.width / 2);
+      const dy = e.clientY - (r.top + r.height / 2);
+      btn.style.transform = `translate(${dx * 0.22}px, ${dy * 0.3}px)`;
+    });
+    btn.addEventListener('pointerleave', () => {
+      btn.style.transform = '';
+    });
+  });
+
+  // curseur : un cercle qui suit la souris avec un léger retard
+  const cursor = document.getElementById('cursor');
+  if (cursor) {
+    let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
+
+    window.addEventListener('pointermove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursor.classList.add('on');
+    });
+
+    document.addEventListener('pointerover', (e) => {
+      cursor.classList.toggle('big', !!e.target.closest('a, button'));
+    });
+
+    function moveCursor() {
+      ringX += (mouseX - ringX) * 0.18;
+      ringY += (mouseY - ringY) * 0.18;
+      cursor.style.left = ringX + 'px';
+      cursor.style.top = ringY + 'px';
+      requestAnimationFrame(moveCursor);
+    }
+    moveCursor();
+  }
+}
