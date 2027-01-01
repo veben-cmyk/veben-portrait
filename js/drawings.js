@@ -6,6 +6,7 @@ const sections = [
 
 const drawings = [
   // ----- Portraits -----
+
   { section: 'portraits', img: 'verre', title: 'Éclats', date: '26 avr. 2025', tech: 'Graphite sur papier',
     alt: 'Portrait au graphite d’une femme dont le visage est brisé par des éclats de verre',
     story: 'Un exercice sur la matière : dessiner le verre brisé, ses reflets, avec le visage qui se fragmente derrière.' },
@@ -42,10 +43,20 @@ const drawings = [
   { section: 'portraits', img: 'doigts', title: 'Entre les doigts', date: '4 juil. 2024', tech: 'Graphite sur papier',
     alt: 'Dessin au graphite d’un œil entre des doigts ornés d’une bague',
     story: 'Une reproduction d’une photo très populaire, pour travailler les mains, les reflets sur la peau et le regard.' },
+      { section: 'portraits', img: 'regard-calme', title: 'regard-calme', date: '02 oct. 2024', tech: 'Graphite sur papier',
+    alt: 'Portrait au graphite d’une jeune femme aux cheveux tirés en arrière, regard droit, col relevé',
+    story: 'Le portrait , dessiné pour une fille, avec un regard droit et des cheveux tirés en arrière.' },
+  { section: 'portraits', img: 'sourire-montre_1', title: 'Pour le voyage', date: '[]', tech: 'Graphite sur papier',
+    alt: 'Portrait au graphite d’un homme souriant en costume, mains croisées et montre au poignet',
+    story: 'Un portrait offert à un ami avant son départ pour le Canada, que je lui ai envoyé pour qu’il garde un souvenir avec lui.' },
+  { section: 'portraits', img: 'numero-cinq', title: 'Never miss his target', date: '30 sept. 2024', tech: 'Graphite sur papier',
+    alt: 'Portrait au graphite d’un homme souriant en chemise, avec le numéro 5 et une phrase manuscrite',
+    story: 'Un cadeau pour mon coach de peinture numérique, avec la phrase « Never miss his target » écrite à la main faisant référence à son slogan .' },
 
   // ----- Personnages et mangas -----
   { section: 'personnages', img: 'joker', title: 'Feu et fumée', date: '11 sept. 2024', tech: 'Graphite sur papier',
     alt: 'Portrait au graphite d’un personnage maquillé en clown qui fume',
+  
     story: 'Un exercice sur la lumière du feu au bout de la cigarette, et sur la fumée qui monte.' },
   { section: 'personnages', img: 'naruto', title: 'Naruto', date: '24 nov. 2023', tech: 'Graphite sur papier',
     alt: 'Portrait au graphite de Naruto, bandeau frontal, yeux bleus, visage marqué',
