@@ -189,7 +189,26 @@ window.addEventListener('scroll', () => {
 onScroll();
 
 // hero : déclenche l'animation des lignes une fois la page chargée
-window.addEventListener('load', () => root.classList.add('ready'));
+
+// avant premiere logo
+const preloader = document.getElementById('preloader');
+let seen = false;
+try { seen = sessionStorage.getItem('seen') === '1'; } catch (e) {}
+
+function revealSite() {
+  if (preloader) preloader.classList.add('done');
+  root.classList.add('ready');
+  try { sessionStorage.setItem('seen', '1'); } catch (e) {}
+}
+
+window.addEventListener('load', () => {
+  if (!preloader || seen || reduceMotion) {
+    if (preloader) preloader.remove();
+    revealSite();
+    return;
+  }
+  setTimeout(revealSite, 1000);
+});
 
 // bandeau : on duplique le contenu pour que la boucle soit continue
 const marqueeTrack = document.getElementById('marquee-track');
@@ -207,7 +226,7 @@ function animateCount(el) {
     return;
   }
 
-  const duration = 1600;
+  const duration = 3000;
   const startTime = performance.now();
 
   function frame(now) {
