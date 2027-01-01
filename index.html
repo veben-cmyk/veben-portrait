@@ -45,6 +45,12 @@
 
 <body class="bg-bg text-ink font-sans">
     <div id="progress"></div>
+    <div id="cursor"></div>
+    <div id="preloader">
+        <!-- copie ici les deux <img> du logo de ton header, avec leurs classes -->
+        <img src="images/img/logo-clair.svg" alt="Veben" class="logo-dark h-11 md:h-16 w-auto">
+        <img src="images/img/logo.svg" alt="Veben" class="logo-light h-11 md:h-16 w-auto">
+    </div>
 
     <!-- PARTIE I -->
     <header class="sticky top-0 z-50 bg-bg border-b border-line">
@@ -66,7 +72,7 @@
             <div class="flex items-center gap-3">
                 <button id="theme-toggle" type="button"
                 class="hidden md:inline-flex rounded-full border border-line px-3 py-1.5 text-sm"></button>
-                <a href="#commander"
+                <a href="#commander" data-magnetic
                 class="inline-flex items-center min-h-11 px-[22px] rounded-full bg-brand text-white text-[15px] hover:brightness-110 transition">Commander</a>
                 <button id="menu-btn" type="button" aria-label="Menu" aria-expanded="false"
                 class="md:hidden w-11 h-11 rounded-full border border-line text-xl">☰</button>
@@ -78,7 +84,7 @@
             <a href="index.html" class="block py-3.5 text-xl border-b border-line">Accueil</a>
             <a href="#galerie" class="block py-3.5 text-xl border-b border-line">Galerie</a>
             <a href="archive.html" class="block py-3.5 text-xl border-b border-line">Archive</a>
-            <a href="#commander" class="block py-3.5 text-xl border-b border-line">Commander</a>
+            <a href="#commander" data-magnetic class="block py-3.5 text-xl border-b border-line">Commander</a>
             <a href="#apropos" class="block py-3.5 text-xl border-b border-line">À propos</a>
             <button id="theme-toggle-mobile" type="button" class="mt-4 rounded-full border border-line px-3 py-1.5 text-sm"></button>
         </div>
@@ -111,8 +117,8 @@
 
 
         <div class="reveal mt-10 flex flex-wrap gap-3" style="transition-delay: 650ms">
-            <a href="#commander" class="rounded-full bg-brand px-6 py-3 font-medium text-white hover:opacity-90">Commander un dessin</a>
-            <a href="#galerie" class="rounded-full border border-white/40 px-6 py-3 text-white hover:bg-white/10">Voir les dessins</a>
+            <a href="#commander" data-magnetic class="rounded-full bg-brand px-6 py-3 font-medium text-white hover:opacity-90">Commander un dessin</a>
+            <a href="#galerie" data-magnetic class="rounded-full border border-white/40 px-6 py-3 text-white hover:bg-white/10">Voir les dessins</a>
         </div>
 
 
